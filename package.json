@@ -1,0 +1,16 @@
+{
+  "name": "async-example",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest --reporter verbose --run"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0"
+  }
+}
